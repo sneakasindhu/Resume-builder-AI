@@ -1,0 +1,83 @@
+{
+  "candidate": {
+    "name": "Sneaka J",
+    "target_job_title": "Python Developer",
+    "location": "Podanur",
+    "phone": "9242601292",
+    "email": "sneakabujjii3366@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sneaka-j-900715374",
+    "github": null
+  },
+  "education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "degree": "B.Tech",
+      "specialization": "Artificial Intelligence and Data Science",
+      "score": "89%",
+      "expected_graduation_year": "2028"
+    }
+  ],
+  "technical_skills": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "C"
+    ],
+    "web_technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "database": [
+      "MySQL"
+    ],
+    "ai_data_science": [
+      "Machine Learning",
+      "Deep Learning"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Attendance Management System Using Face Recognition",
+      "summary": "A project concept for recording and managing attendance by identifying registered individuals through face recognition, helping reduce manual attendance entry.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    },
+    {
+      "name": "AI-Based Image Generation",
+      "summary": "An AI-focused project that explores generating images from user-provided text prompts or other inputs using image-generation techniques.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    },
+    {
+      "name": "Weather Prediction Using Machine Learning",
+      "summary": "A machine-learning project focused on analysing weather-related data and using patterns in the data to estimate weather conditions.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    },
+    {
+      "name": "Job Recommendation System Using NLP and LLM",
+      "summary": "An intelligent job-matching project concept that analyses candidate information and job descriptions using natural language processing and large language models to identify relevant opportunities.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    },
+    {
+      "name": "Cloud-Based Assignment Submission and Evaluation System",
+      "summary": "A cloud-oriented platform concept for allowing students to submit assignments online and enabling instructors to review, evaluate, and manage submissions.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    },
+    {
+      "name": "Library Management System",
+      "summary": "A software application concept for organizing library records, managing book information, and supporting book issue and return workflows.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    },
+    {
+      "name": "Predicting Customer Purchase Probability",
+      "summary": "A machine-learning project focused on analysing customer-related data to estimate the likelihood of a customer making a purchase.",
+      "summary_type": "drafted_from_project_title; confirm against actual implementation"
+    }
+  ],
+  "internship": [
+    {
+      "company": "RigelSoft Technologies",
+      "role": "Junior Python Developer",
+      "duration": null,
+      "responsibilities": null
+    }
+  ]
+}
